@@ -1,0 +1,27 @@
+.parent_action{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.decrement:hover{
+    border-color: #ff0000;
+}
+
+.increment:hover{
+    border-color: #1eff00;
+}
+
+.numberZero{
+    width: 90px;
+}
+
+.warning{
+    display: flex;
+    justify-content: center;
+    color: #ff2d2d;
+    font-size: 15px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
